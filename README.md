@@ -353,7 +353,7 @@ If you only want to use the pre-trained model for predictions, you **don't need*
 
 ### Dataset Statistics
 
-*(Add your actual statistics here)*
+
 
 - Total Images: XXX
 - Training Images: XXX (Cancer: XXX, Non-Cancer: XXX)
@@ -448,7 +448,7 @@ fetch('http://127.0.0.1:5000/predict', {
 
 ### Model Metrics
 
-*(Add your actual metrics after training)*
+
 
 - **Training Accuracy**: XX%
 - **Validation Accuracy**: XX%
@@ -528,34 +528,6 @@ This project is licensed under the **MIT License** - see the [LICENSE]
 
 ---
 
-## 👥 Authors & Contributors
-
-**Lead Developer**: [Your Name]
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
-
----
-
-## 🙏 Acknowledgments
-
-- Dataset providers and medical institutions
-- TensorFlow and Keras development teams
-- Flask framework contributors
-- Bootstrap and frontend library developers
-- Healthcare professionals who provided domain expertise
-- Open-source community
-
----
-
-## 📞 Contact
-
-For questions, suggestions, or collaborations:
-
-- **Email**: your.email@example.com
-- **GitHub Issues**: [Create an issue](https://github.com/yourusername/orallip-v2/issues)
-- **LinkedIn**: [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
-
----
 
 ## 📚 References
 
@@ -574,8 +546,6 @@ If you find this project helpful, please consider giving it a ⭐ on GitHub!
 ---
 
 <div align="center">
-
-**Made with ❤️ for better healthcare**
 
 [⬆ Back to Top](#-orallip---oral-cancer-detection-system)
 
